@@ -1,0 +1,42 @@
+{
+  "name": "mcp-password-generator",
+  "version": "1.0.0",
+  "description": "MCP server for Password Generator Pro — generate cryptographically secure passwords and passphrases with custom rules",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-password-generator": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "password-generator",
+    "passphrase",
+    "security",
+    "crypto",
+    "ai-agent",
+    "colossal-api"
+  ],
+  "author": "Colossal API",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/colossal-api/mcp-password-generator"
+  },
+  "homepage": "https://cosmicapi.dev/products/password-generator"
+}
